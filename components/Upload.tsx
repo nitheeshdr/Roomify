@@ -5,6 +5,7 @@ import {PROGRESS_INCREMENT, REDIRECT_DELAY_MS, PROGRESS_INTERVAL_MS} from "../li
 
 interface UploadProps {
     onComplete?: (base64Data: string) => void;
+    
 }
 
 const Upload = ({ onComplete }: UploadProps) => {
